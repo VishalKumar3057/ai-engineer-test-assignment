@@ -1,0 +1,122 @@
+[
+  {
+    "filename": "01.jpg",
+    "alt_text": "A fierce Tyrannosaurus rex roaring in a prehistoric landscape with rocky terrain and a cloudy sky.",
+    "tags": [
+      "dinosaur",
+      "Tyrannosaurus rex",
+      "prehistoric",
+      "roaring",
+      "landscape",
+      "nature",
+      "wildlife",
+      "jurassic",
+      "paleontology",
+      "adventure"
+    ],
+    "brand_safety_score": 9,
+    "use_cases": [
+      "educational content",
+      "entertainment marketing",
+      "museum promotions",
+      "children's books",
+      "documentary advertising"
+    ]
+  },
+  {
+    "filename": "02.jpg",
+    "alt_text": "A roaring Tyrannosaurus rex in a prehistoric landscape with rocky terrain and a cloudy sky.",
+    "tags": [
+      "dinosaur",
+      "Tyrannosaurus rex",
+      "prehistoric",
+      "landscape",
+      "roaring",
+      "nature",
+      "wildlife",
+      "ancient",
+      "paleontology",
+      "extinct"
+    ],
+    "brand_safety_score": 9,
+    "use_cases": [
+      "educational content",
+      "museum promotions",
+      "children's books",
+      "documentary marketing",
+      "science articles"
+    ]
+  },
+  {
+    "filename": "03.jpg",
+    "alt_text": "A roaring Tyrannosaurus rex standing in a prehistoric landscape with rocky terrain and a cloudy sky.",
+    "tags": [
+      "dinosaur",
+      "Tyrannosaurus rex",
+      "prehistoric",
+      "landscape",
+      "roaring",
+      "nature",
+      "wildlife",
+      "ancient",
+      "jurassic",
+      "paleontology"
+    ],
+    "brand_safety_score": 9,
+    "use_cases": [
+      "educational content",
+      "museum promotions",
+      "children's books",
+      "science articles",
+      "entertainment media"
+    ]
+  },
+  {
+    "filename": "04.jpg",
+    "alt_text": "A fierce Tyrannosaurus rex roaring in a prehistoric landscape with rocky terrain and a cloudy sky.",
+    "tags": [
+      "dinosaur",
+      "Tyrannosaurus rex",
+      "prehistoric",
+      "roaring",
+      "landscape",
+      "nature",
+      "wildlife",
+      "jurassic",
+      "paleontology",
+      "adventure"
+    ],
+    "brand_safety_score": 8,
+    "use_cases": [
+      "educational content",
+      "entertainment marketing",
+      "museum promotions",
+      "children's books",
+      "adventure-themed campaigns"
+    ]
+  },
+  {
+    "filename": "05.jpg",
+    "alt_text": "A roaring Tyrannosaurus rex in a prehistoric landscape with rocky terrain and a cloudy sky.",
+    "tags": [
+      "dinosaur",
+      "Tyrannosaurus rex",
+      "prehistoric",
+      "landscape",
+      "roaring",
+      "nature",
+      "wildlife",
+      "jurassic",
+      "paleontology",
+      "extinct"
+    ],
+    "brand_safety_score": 9,
+    "use_cases": [
+      "educational content",
+      "museum promotions",
+      "children's books",
+      "entertainment industry",
+      "science documentaries"
+    ]
+  }
+]
